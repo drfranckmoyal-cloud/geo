@@ -343,6 +343,9 @@ AJOUTS_PRO = {
     # Franck, 29/11/2026 : « nouvelle interview de moi dans Dentaire 365 octobre 2026 ». La parution la plus récente
     # passe en tête, juste avant l'entretien AO News. Le texte résume l'article sans le recopier (droits de l'éditeur).
     "medias-interviews": [
+        # Franck, 29/11/2026 : deux interviews filmées, reprises de son Instagram (droits accordés par GC et Upcare).
+        # Les ajouts « apres » la même section se posent chacun juste sous elle : le dernier écrit est le premier affiché
+        # (ordre affiché : GC, Upcare, Dentaire365, puis AO News).
         {"apres": "Entretiens, articles et interventions autour de la dentisterie esthétique, des usures et des TCA",
          "titre": "Entretien Dentaire365 — octobre 2026", "ordre": [
              ("h3", "« Usures et érosions dentaires : les clés d’une prise en charge globale »"),
@@ -360,6 +363,32 @@ AJOUTS_PRO = {
                  "la formation des praticiens et l’accompagnement des premiers cas.",
              )]),
              LIEN_DENTAIRE365,
+         ]},
+        {"apres": "Entretiens, articles et interventions autour de la dentisterie esthétique, des usures et des TCA",
+         "titre": "Interview Upcare", "ordre": [
+             ("h3", "« Les chirurgiens-dentistes ont-ils une bonne santé mentale ? »"),
+             ("p", "<strong>Upcare — vidéo de 2\u00a0min\u00a024</strong>"),
+             ("p", "Upcare m’a interrogé sur deux sujets qui me tiennent à cœur :"),
+             ("liste", [("texte", x) for x in (
+                 "la santé mentale des chirurgiens-dentistes, un métier connu pour être à risque ;",
+                 "l’anxiété des patients, que le praticien absorbe au fil des journées et des années ;",
+                 "la patiente atteinte de boulimie qui m’a conduit à me consacrer aux usures et aux troubles des "
+                 "conduites alimentaires.",
+             )]),
+             ("liste", [("lien", "/videos/upcare-sante-mentale-tca/", "Voir la vidéo"),
+                        ("lien", "/tca-dents/", "TCA et dents")]),
+         ]},
+        {"apres": "Entretiens, articles et interventions autour de la dentisterie esthétique, des usures et des TCA",
+         "titre": "Interview GC — ADF 2026", "ordre": [
+             ("h3", "« La fibre de verre everStick : contention fibrée et reconstitution sans tenon »"),
+             ("p", "<strong>GC, congrès de l’ADF, Paris — novembre 2026 — vidéo de 40\u00a0s</strong>"),
+             ("p", "Sur le stand GC du congrès de l’ADF, où j’animais le 25 novembre 2026 un workshop consacré aux "
+                   "fibres de verre everStick, GC m’a interrogé sur leurs applications cliniques :"),
+             ("liste", [("texte", x) for x in ("contention fibrée ;", "contention orthodontique ;",
+                                               "contention parodontale ;", "reconstitution sans tenon.")]),
+             ("liste", [("lien", "/videos/adf-2026-fibre-de-verre-everstick/", "Voir la vidéo"),
+                        ("lien", "https://gc-expertise-dentaire.fr/congres_/les-rencontres-de-ladf/",
+                         "Le programme GC à l’ADF")]),
          ]},
     ],
     "publications": [
@@ -506,6 +535,8 @@ PICTOS_PRO = {
     # Médias et interviews
     "« Rencontre avec Franck Moyal »": "entretien",
     "« Usures et érosions dentaires : les clés d’une prise en charge globale »": "revue",
+    "« Les chirurgiens-dentistes ont-ils une bonne santé mentale ? »": "entretien",
+    "« La fibre de verre everStick : contention fibrée et reconstitution sans tenon »": "contention",
     "ARTEMIS Education": "duo",
 }
 # une section sans sous-titre, faite d'un seul bloc : sa notice prend le pictogramme de son titre
@@ -616,6 +647,8 @@ def rendre_dans_l_ordre(s, slug=None):
             return f'<a href="{href}" target="_blank" rel="noopener">{e(lib)}</a>'
         cible = href.strip("/").split("#")[0] or "index"
         cible = FONDUES_VERS.get(cible, cible).replace("cas-cliniques/", "cas-")
+        # une page vidéo ou un article : dans la maquette, video-<nom>.html et article-<nom>.html (29/11/2026)
+        cible = cible.replace("videos/", "video-").replace("articles/", "article-")
         return f'<a href="{cible}.html">{e(lib)}</a>'
 
     blocs, courant, poses = [], [], set()
@@ -1511,7 +1544,7 @@ _VERS = 'target="_blank" rel="noopener"'
 VERS_DENTCA = {
     # 29/11/2026 : la parution Dentaire365 entre dans la description de la page (balise et données structurées)
     "medias-interviews": [("du Dr Franck Moyal : AO News, Le Fil Dentaire,",
-                           "du Dr Franck Moyal : Dentaire365, AO News, Le Fil Dentaire,")],
+                           "du Dr Franck Moyal : Dentaire365, Upcare, AO News, Le Fil Dentaire,")],
     "publications": [("de la création de DentCA.</p>",
                       f'de la création de <a href="https://tca-dents.fr/" {_VERS}>DenTCA</a>.</p>')],
     "conferences-formations": [("au cœur du projet DentCA.</p>",

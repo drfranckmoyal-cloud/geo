@@ -266,7 +266,9 @@ PRATICIEN = {
     "knowsAbout": ["Dentisterie esthétique", "Dentisterie adhésive", "Usure dentaire", "Érosion dentaire",
                    "Troubles des conduites alimentaires et santé bucco-dentaire", "Réhabilitation des dents usées",
                    "Facettes dentaires", "Composite stratifié", "Composite bonding", "Éclaircissement dentaire",
-                   "Infiltration de résine (ICON)", "MIH", "Bruxisme"],
+                   "Infiltration de résine (ICON)", "MIH", "Bruxisme",
+                   # Franck, 29/11/2026 : « on doit rajouter une compétence : contention fibrée » (workshop GC à l'ADF)
+                   "Contention fibrée", "Reconstitution corono-radiculaire sans tenon", "Fibre de verre (everStick)"],
     "affiliation": [
         {"@type": "Hospital", "name": "Hôpital Pitié-Salpêtrière (AP-HP)",
          "url": "https://pitiesalpetriere.aphp.fr/"},
