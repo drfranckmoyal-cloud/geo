@@ -1,0 +1,46 @@
+titre: Usures et érosions dentaires : la cause d’abord, la reconstruction ensuite
+court: Usures et érosions : la cause d’abord
+date: 2026-11-29
+public: confreres
+genre: Article
+paru: Entretien paru dans Dentaire365, n° 25, octobre 2026
+paru_lien: https://www.dentaire365.fr/chirurgien-dentiste/formation/usures-et-erosions-dentaires-les-cles-dune-prise-en-charge-globale/
+voir: usures-dentaires, erosion-dentaire, conferences-formations
+brouillon: oui
+---
+En octobre, Dentaire365 a publié la synthèse d’un entretien que j’ai donné sur la prise en charge des usures et des érosions dentaires. J’y reviens ici en quelques idées, pour les confrères qui reçoivent ces patients sans toujours savoir par où commencer.
+
+## Une usure n’est pas un diagnostic
+
+Devant des dents usées, la tentation est de restaurer. Je commence toujours ailleurs : par la cause. Une usure mécanique — bruxisme, brossage trop appuyé ou dentifrice abrasif, habitude de mordiller un stylo — ne ressemble pas à une érosion, et une érosion venue de l’intérieur ne se présente pas comme une érosion liée à l’alimentation. Chez un même patient, plusieurs mécanismes se superposent souvent.
+
+## Chercher l’acide, partout
+
+L’érosion a deux origines. De l’intérieur : le reflux gastro-œsophagien, les troubles des conduites alimentaires, les nausées et le reflux de la grossesse, les remontées acides qui suivent parfois une chirurgie bariatrique. De l’extérieur : les boissons et les aliments acides, l’alcool, certains régimes, les médicaments qui réduisent la salive — psychotropes, antidépresseurs —, et des expositions plus inattendues, comme la sommellerie ou la natation.
+
+C’est l’examen clinique qui oriente, complété par un interrogatoire ciblé : le brossage, l’alimentation, les traitements, les maladies associées. Une usure peut ainsi révéler un reflux méconnu ou un trouble des conduites alimentaires. La prise en charge dépasse alors largement la dent.
+
+## Un bilan avant tout projet
+
+Avant de proposer quoi que ce soit, je fais un bilan complet : photographies, analyse esthétique et fonctionnelle, mastication, position de la mandibule. Quand les dents s’usent, la mandibule ne trouve plus toujours une position stable ; il faut la lui rendre avant d’entreprendre les restaurations.
+
+## Reconstruire en ajoutant
+
+Quand une réhabilitation est nécessaire, elle suit en général trois temps :
+
+- le bilan, et un projet à la fois esthétique, clinique et fonctionnel
+- la création de l’espace perdu : on augmente la dimension verticale par des restaurations collées sur les dents postérieures
+- les restaurations esthétiques et fonctionnelles des dents antérieures
+
+Augmenter la dimension verticale permet une dentisterie additive : on rend aux dents ce qu’elles ont perdu, au lieu de les tailler pour faire de la place, comme on le faisait autrefois. L’ampleur du traitement suit la sévérité de l’usure : une atteinte étendue demande une réhabilitation globale, une atteinte modérée des gestes plus limités. Mais on raisonne toujours sur l’ensemble de la bouche, jamais sur une ou deux dents isolées.
+
+## Ce qu’il faut maîtriser
+
+Traiter les usures mobilise presque toute la dentisterie. La dentisterie adhésive — matériaux, collage, facettes, onlays, composites — en est le socle, mais elle ne suffit pas : le plus difficile est le raisonnement qui précède le geste, analyser le patient dans sa globalité et construire le plan de traitement. C’est ce qui se transmet le mieux en formation, et plus encore en réalisant ses premiers cas aux côtés d’un confrère expérimenté.
+
+Pour qui ne prend pas encore ces patients en charge, la première étape est simple : apprendre à reconnaître les usures. Elles sont fréquentes, et encore trop peu recherchées.
+
+## Sources
+
+- Loomans B, Opdam N, Attin T, et al. Severe Tooth Wear: European Consensus Statement on Management Guidelines. J Adhes Dent. 2017. DOI : 10.3290/j.jad.a38102
+- Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. Clin Oral Investig. 2008;12(Suppl 1):S65–S68. DOI : 10.1007/s00784-007-0181-5

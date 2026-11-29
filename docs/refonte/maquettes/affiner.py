@@ -43,6 +43,8 @@ REVISIONS.update({u: "2026-11-10" for u in (
 # 17/11/2026 : DenTCA, réseau en ligne sur tca-dents.fr, relié par des liens et par les données (stratégie SEO/GEO)
 REVISIONS_DENTCA = ("/tca-dents/", "/franck-moyal/", "/publications/", "/conferences-formations/")
 REVISIONS.update({u: "2026-11-17" for u in REVISIONS_DENTCA})
+# 29/11/2026 : l'entretien Dentaire365 ajouté à la page Médias et interviews
+REVISIONS["/medias-interviews/"] = "2026-11-29"
 LARGEURS = (400, 800, 1200, 1600)
 
 # ── 1. les images ─────────────────────────────────────────────────────────
@@ -279,6 +281,20 @@ PRATICIEN = {
                                  "fondé par le Dr Franck Moyal.",
                   "founder": {"@id": RACINE + "/#franck-moyal"}}],
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "Université Paris Diderot (Paris VII)"},
+    # 29/11/2026 : les entretiens parus dans la presse professionnelle (page Médias et interviews)
+    "subjectOf": [
+        {"@type": "Article", "headline": "Usures et érosions dentaires : les clés d'une prise en charge globale",
+         "url": "https://www.dentaire365.fr/chirurgien-dentiste/formation/"
+                "usures-et-erosions-dentaires-les-cles-dune-prise-en-charge-globale/",
+         "datePublished": "2026-10", "inLanguage": "fr-FR",
+         "author": {"@type": "Person", "name": "Odile Choubert-Moly"},
+         "publisher": {"@type": "Organization", "name": "Dentaire365", "url": "https://www.dentaire365.fr/"},
+         "about": ["Usure dentaire", "Érosion dentaire"]},
+        {"@type": "Article", "headline": "Rencontre avec Franck Moyal",
+         "url": "https://www.aonews-lemag.fr/rencontre-avec-franck-moyal-ao-81-mars-2026/",
+         "datePublished": "2026-03", "inLanguage": "fr-FR",
+         "publisher": {"@type": "Organization", "name": "AO News", "url": "https://www.aonews-lemag.fr/"}},
+    ],
     "worksFor": {"@id": RACINE + "/#practice"},
     # Franck, 10/11/2026 : le numéro RPPS se publie ; il relie le site aux annuaires officiels.
     "identifier": {"@type": "PropertyValue", "propertyID": "RPPS", "value": "10005198790"},

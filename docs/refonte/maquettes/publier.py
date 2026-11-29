@@ -47,6 +47,10 @@ INTERNES = {"sommaire", "polices"}
 # pages écrites mais pas encore validées par Franck : elles restent dans la maquette, rien ne part en ligne,
 # et le contrôle des liens morts refuserait qu'une page publique mène à elles (22/11/2026, ecrire-actes.py)
 EN_ATTENTE = {"gingivectomie-paris", "edge-bonding-paris"}
+# … et les articles marqués « brouillon: oui » (articles.py)
+_ARTICLES = os.path.join(ICI, "articles")
+EN_ATTENTE |= {"article-" + n[:-4] for n in os.listdir(_ARTICLES) if n.endswith(".txt")
+               and re.search(r"^brouillon:\s*oui\s*$", open(os.path.join(_ARTICLES, n), encoding="utf-8").read(), re.M)}
 # pages fondues dans une autre (D77, D95) : leur adresse redirige
 FONDUES = {"diagnostic-usures-dentaires": "usures-dentaires",
            "rehabilitation-dents-usees": "usures-dentaires"}

@@ -10,7 +10,8 @@ articles directement sur mon site, avec une URL qui pointe dessus pour mes
 posts LinkedIn ».
 
 La source d'un article est un fichier texte dans articles/ : quelques lignes
-« clé: valeur » (titre, court, date, public, genre, linkedin, voir), une ligne
+« clé: valeur » (titre, court, date, public, genre, linkedin, voir, et au besoin paru,
+paru_lien, brouillon), une ligne
 « --- », puis le texte. Un paragraphe par bloc ; « ## » ouvre un intertitre,
 « > » une citation, « - » une liste. Le premier paragraphe sert de chapô.
 Le texte est celui de Franck, tel quel : on ne réécrit rien.
@@ -19,6 +20,10 @@ Exception, le 12/11/2026 : pour pousser TCA, usure et bruxisme, Franck a demand�
 répondant chacun à une question de patient (boulimie-dents, se-brosser-les-dents-apres-avoir-vomi,
 bruxisme-gouttiere-suffit-elle, dents-usees-quand-consulter). Claude les a écrits à partir des pages
 Usure dentaire, TCA et Bruxisme déjà validées ; Franck les relit avant la mise en ligne.
+
+Le 29/11/2026, pour l'entretien paru dans Dentaire365 : « paru » et « paru_lien » nomment la parution dont
+l'article prolonge le sujet, avec un lien vers elle ; « brouillon: oui » écrit la page pour la relecture,
+mais la garde hors de la liste et des articles récents — et publier.py ne la met pas en ligne.
 
     python3 docs/refonte/maquettes/articles.py
 """
@@ -206,6 +211,11 @@ def page_article(a, recents):
             <h4>Aussi sur LinkedIn</h4>
             <p><a href="{H.escape(a['linkedin'])}" target="_blank" rel="noopener">Le même article, publié le {date_fr(a['date'])} <span class="ext">↗</span></a></p>
           </div>''' if a.get("linkedin") else "")
+    paru = (f'''
+          <div class="fiche">
+            <h4>Paru dans la presse</h4>
+            <p><a href="{H.escape(a['paru_lien'])}" target="_blank" rel="noopener">{t(a['paru'])} <span class="ext">↗</span></a></p>
+          </div>''' if a.get("paru") and a.get("paru_lien") else "")
     if a["public"] == "patients":
         appel = '''  <section class="appel">
     <div class="contenu">
@@ -247,7 +257,7 @@ def page_article(a, recents):
       <div class="fiche">
         <h4>Partager</h4>
         <p class="billet__partage"><a href="{partage}" target="_blank" rel="noopener">Sur LinkedIn <span class="ext">↗</span></a> · <button type="button" class="billet__copier" data-lien="{url}">Copier le lien</button></p>
-      </div>{linkedin}
+      </div>{paru}{linkedin}
       <div class="fiche">
         <h4>Sur le même sujet</h4>
         <p class="billet__voir">{voir}</p>
@@ -296,7 +306,9 @@ document.querySelectorAll('.billet__copier').forEach(function (b) {{
          "author": {"@id": G.RACINE_WEB + "#franck-moyal"},
          "publisher": {"@id": G.RACINE_WEB + "#franck-moyal"},
          "audience": {"@type": "Audience", "audienceType":
-                      "Patients" if a["public"] == "patients" else "Chirurgiens-dentistes"}},
+                      "Patients" if a["public"] == "patients" else "Chirurgiens-dentistes"},
+         **({"isBasedOn": {"@type": "Article", "name": a["paru"], "url": a["paru_lien"]}}
+            if a.get("paru") and a.get("paru_lien") else {})},
         fil(url, [("Articles", G.RACINE_WEB + "articles/"), (a.get("court", a["titre"]), url)]),
     ]
     return page.replace("@@JSONLD@@", jsonld(noeuds))
@@ -364,7 +376,8 @@ def page_liste(entrees, articles):
 def main():
     articles = [lire(os.path.join(SOURCES, n)) for n in sorted(os.listdir(SOURCES))
                 if n.endswith(".txt")]
-    entrees = sorted(articles + [page_existante(x) for x in DEJA_SUR_LE_SITE],
+    publies = [a for a in articles if a.get("brouillon") != "oui"]
+    entrees = sorted(publies + [page_existante(x) for x in DEJA_SUR_LE_SITE],
                      key=lambda x: x["date"], reverse=True)
     # les anciennes pages d'article disparaissent avec leur source
     for n in os.listdir(G.SORTIE):
@@ -376,10 +389,13 @@ def main():
         open(os.path.join(G.SORTIE, a["fichier"] + ".html"), "w", encoding="utf-8").write(
             page_article(a, recents))
     open(os.path.join(G.SORTIE, "articles.html"), "w", encoding="utf-8").write(
-        page_liste(entrees, articles))
+        page_liste(entrees, publies))
     print(f"articles : {len(articles)} page(s) d'article, {len(entrees)} entrée(s) dans la liste")
     for x in entrees:
         print(f"  {x['date']}  {x['minutes']:2d} min  {x['fichier']}")
+    for a in articles:
+        if a not in publies:
+            print(f"  brouillon, hors de la liste et pas en ligne : {a['fichier']}")
 
 
 if __name__ == "__main__":

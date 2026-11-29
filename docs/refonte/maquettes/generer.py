@@ -330,7 +330,35 @@ def _fr(s):
     return re.sub(r" ([:;?!»])", " \\1", s).replace("« ", "« ")
 
 
+# l'article en ligne (relevé du 29/11/2026) : le début est en accès libre, la suite réservée aux abonnés
+LIEN_DENTAIRE365 = ("liste", [("lien", "https://www.dentaire365.fr/chirurgien-dentiste/formation/"
+                                       "usures-et-erosions-dentaires-les-cles-dune-prise-en-charge-globale/",
+                               "Lire l’article (la suite est réservée aux abonnés)"),
+                              ("lien", "/usures-dentaires/", "Usure dentaire : causes et traitements")])
+
 AJOUTS_PRO = {
+    # Franck, 29/11/2026 : « nouvelle interview de moi dans Dentaire 365 octobre 2026 ». La parution la plus récente
+    # passe en tête, juste avant l'entretien AO News. Le texte résume l'article sans le recopier (droits de l'éditeur).
+    "medias-interviews": [
+        {"apres": "Entretiens, articles et interventions autour de la dentisterie esthétique, des usures et des TCA",
+         "titre": "Entretien Dentaire365 — octobre 2026", "ordre": [
+             ("h3", "« Usures et érosions dentaires : les clés d’une prise en charge globale »"),
+             ("p", "<strong>Dentaire365, n° 25, octobre 2026, pages 42 et 43</strong>"),
+             ("p", "Dans sa rubrique « Pratique professionnelle », Dentaire365 publie la synthèse d’un entretien "
+                   "consacré à la prise en charge des usures et des érosions dentaires, recueilli par Odile "
+                   "Choubert-Moly et illustré de deux de mes cas cliniques."),
+             ("p", "L’entretien aborde notamment :"),
+             ("liste", [("texte", x) for x in (
+                 "l’identification de la cause, avant tout traitement : usure mécanique ou érosion chimique ;",
+                 "les causes de l’érosion : reflux, troubles des conduites alimentaires, grossesse, chirurgie "
+                 "bariatrique, alimentation, médicaments ;",
+                 "le bilan initial : photographies, bilan esthétique et fonctionnel, position de la mandibule ;",
+                 "la réhabilitation globale en trois étapes, avec augmentation de la dimension verticale ;",
+                 "la formation des praticiens et l’accompagnement des premiers cas.",
+             )]),
+             LIEN_DENTAIRE365,
+         ]},
+    ],
     "publications": [
         {"dans": "Pathologie et chirurgie orale", "apres_h3": "La chirurgie orale",
          "ordre": [("p", "<strong>Éditions CdP — 2010</strong>")]},
@@ -413,7 +441,8 @@ AJOUTS_PRO = {
 def ajouter(slug, sections):
     """Pose les ajouts de AJOUTS_PRO ; un ajout qui ne trouve pas sa place arrête la fabrication."""
     def propre(ordre):
-        return [(g, _fr(v)) if g != "liste" else (g, [(k, _fr(x)) for k, x in v]) for g, v in ordre]
+        # un élément de liste est (genre, texte), ou (« lien », adresse, libellé) : l'adresse ne se touche pas
+        return [(g, _fr(v)) if g != "liste" else (g, [x[:-1] + (_fr(x[-1]),) for x in v]) for g, v in ordre]
 
     sections = [dict(s, ordre=list(s["ordre"])) if s.get("ordre") else s for s in sections]
     for a in AJOUTS_PRO.get(slug, []):
@@ -473,6 +502,7 @@ PICTOS_PRO = {
     "Travailler avec d’autres disciplines": "association",
     # Médias et interviews
     "« Rencontre avec Franck Moyal »": "entretien",
+    "« Usures et érosions dentaires : les clés d’une prise en charge globale »": "revue",
     "ARTEMIS Education": "duo",
 }
 # une section sans sous-titre, faite d'un seul bloc : sa notice prend le pictogramme de son titre
@@ -1472,6 +1502,9 @@ def reharmoniser():
 # disparaît avec lui.
 _VERS = 'target="_blank" rel="noopener"'
 VERS_DENTCA = {
+    # 29/11/2026 : la parution Dentaire365 entre dans la description de la page (balise et données structurées)
+    "medias-interviews": [("du Dr Franck Moyal : AO News, Le Fil Dentaire,",
+                           "du Dr Franck Moyal : Dentaire365, AO News, Le Fil Dentaire,")],
     "publications": [("de la création de DentCA.</p>",
                       f'de la création de <a href="https://tca-dents.fr/" {_VERS}>DenTCA</a>.</p>')],
     "conferences-formations": [("au cœur du projet DentCA.</p>",
