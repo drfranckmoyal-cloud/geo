@@ -330,11 +330,14 @@ def _fr(s):
     return re.sub(r" ([:;?!»])", " \\1", s).replace("« ", "« ")
 
 
-# l'article en ligne (relevé du 29/11/2026) : le début est en accès libre, la suite réservée aux abonnés
-LIEN_DENTAIRE365 = ("liste", [("lien", "https://www.dentaire365.fr/chirurgien-dentiste/formation/"
-                                       "usures-et-erosions-dentaires-les-cles-dune-prise-en-charge-globale/",
-                               "Lire l’article (la suite est réservée aux abonnés)"),
-                              ("lien", "/usures-dentaires/", "Usure dentaire : causes et traitements")])
+# l'article : le PDF sur le site, et sa page chez Dentaire365 (début en accès libre, suite réservée aux abonnés)
+LIEN_DENTAIRE365 = ("liste", [
+    # le PDF des deux pages, mis en ligne avec l'accord de Dentaire365 (Franck, 29/11/2026)
+    ("lien", "../../../../src/assets/documents/dentaire365-2026-10-usures-erosions-franck-moyal.pdf",
+     "Lire l’article complet (PDF)"),
+    ("lien", "https://www.dentaire365.fr/chirurgien-dentiste/formation/"
+             "usures-et-erosions-dentaires-les-cles-dune-prise-en-charge-globale/", "Sur le site de Dentaire365"),
+    ("lien", "/usures-dentaires/", "Usure dentaire : causes et traitements")])
 
 AJOUTS_PRO = {
     # Franck, 29/11/2026 : « nouvelle interview de moi dans Dentaire 365 octobre 2026 ». La parution la plus récente
@@ -605,6 +608,10 @@ def rendre_dans_l_ordre(s, slug=None):
     relief = slug in EN_RELIEF
 
     def ancre(href, lib):
+        # un document du site (l'article Dentaire365, 29/11/2026) s'ouvre dans un nouvel onglet ;
+        # publier.py le copie et le ramène à son adresse en ligne (/assets/documents/)
+        if href.endswith(".pdf"):
+            return f'<a href="{href}" target="_blank" rel="noopener">{e(lib)}</a>'
         if href.startswith("http"):
             return f'<a href="{href}" target="_blank" rel="noopener">{e(lib)}</a>'
         cible = href.strip("/").split("#")[0] or "index"
