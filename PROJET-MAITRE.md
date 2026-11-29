@@ -748,6 +748,7 @@ remarques détaillées de Franck) sont archivés tels quels dans
 | 22/11/2026 | F | « crée un dossier sur le bureau pour y mettre les photos demandées ». | Dossier `~/Desktop/Photos Gingivectomie et Edge bonding`, un sous-dossier par emplacement réservé (cinq pour la gingivectomie, quatre pour l'edge bonding) et un LISEZ-MOI ; originaux à ne jamais modifier, comme `icono GEO`. |
 | 29/11/2026 | F | Entretien Dentaire365 d'octobre 2026 à ajouter ; l'article, puis le PDF, sur le site. | D112 : entrée en tête de Médias et interviews, article signé de Franck en brouillon ; PDF seulement avec l'accord de l'éditeur. Rien publié, en attente de son feu vert. |
 | 29/11/2026 | F | « tu peux mettre le pdf sur le site, j'ai l'accord de dentaire365 ». | D112 : PDF en ligne, relié depuis Médias et interviews ; publié, IndexNow 200. |
+| 29/11/2026 | F | « prépare-moi un post planifié pour ce dimanche soir 20 h 30 sur mon compte LinkedIn », puis « ne mentionne pas la journaliste », l'image du titre de l'article à la place de l'aperçu, et « oui programme-le ». | Post LinkedIn programmé le 29/11/2026 à 20 h 30 (vérifié dans « Programmé (1) ») : « Usures et érosions dentaires : par où commencer ? », cinq idées de l'entretien, lien vers `/medias-interviews/`, image du titre fournie par Franck (marges blanches ajoutées), texte alternatif. |
 | 08/10/2026 | C | Liste rendue, vérifiée page par page. Puis premier relevé de visibilité dans les IA : cité une fois sur quatre, et la citation vient de sites tiers, jamais du sien. | D70 |
 
 ---
