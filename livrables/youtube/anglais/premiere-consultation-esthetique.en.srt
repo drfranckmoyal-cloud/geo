@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:01,560
+Come with me and I'll show you
+
+2
+00:00:01,560 --> 00:00:04,200
+how a cosmetic consultation at the dentist's works.
+
+3
+00:00:04,200 --> 00:00:08,160
+We start by welcoming the patient, asking several questions and listening
+
+4
+00:00:08,160 --> 00:00:11,960
+to what they would like to change. They can tell us what bothers them,
+
+5
+00:00:11,960 --> 00:00:15,840
+and we listen carefully so that we can then offer them the best solutions.
+
+6
+00:00:15,840 --> 00:00:19,880
+Next, I carry out a methodical examination of the patient's mouth. After this,
+
+7
+00:00:19,880 --> 00:00:25,920
+I take a complete set of photographs, to document the case and study it afterwards.
+
+8
+00:00:25,920 --> 00:00:30,040
+After the photographs, we take digital impressions of the patient's teeth
+
+9
+00:00:30,040 --> 00:00:34,560
+with a scanner camera, so that we can plan the case in our planning software.
+
+10
+00:00:34,560 --> 00:00:38,400
+Once all this information has been gathered, we sit down with the patient
+
+11
+00:00:38,400 --> 00:00:42,280
+and plan together, to propose the best treatment.
