@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-06",
+  "termes": {
+    "tca": {
+      "clics": 0,
+      "impressions": 37,
+      "position": 3.5
+    },
+    "dentiste tca": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "tca dentaire": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "erosion dentaire": {
+      "clics": 0,
+      "impressions": 1,
+      "position": 99
+    },
+    "érosion dentaire": {
+      "clics": 0,
+      "impressions": 6,
+      "position": 98.5
+    },
+    "erosion dentaire tca": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dentiste erosion dentaire": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "erosion dentaire paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "anorexie dents": {
+      "clics": 0,
+      "impressions": 98,
+      "position": 14.8
+    },
+    "boulimie dents": {
+      "clics": 0,
+      "impressions": 4,
+      "position": 9.8
+    },
+    "troubles alimentaires dents": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dentiste tca paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "bruxisme": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "usure dentaire": {
+      "clics": 0,
+      "impressions": 17,
+      "position": 39
+    },
+    "usures dentaires": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dentiste usure dentaire": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "bruxisme usure dentaire": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "usure dentaire paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dents usées": {
+      "clics": 0,
+      "impressions": 19,
+      "position": 35
+    },
+    "dents courtes": {
+      "clics": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    "specialiste bruxisme paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "traitement usure dentaire": {
+      "clics": 0,
+      "impressions": 28,
+      "position": 44.7
+    },
+    "cabinet spécialiste usure dentaire": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dents trop courtes": {
+      "clics": 0,
+      "impressions": 8,
+      "position": 14
+    },
+    "usure dentaire traitement": {
+      "clics": 0,
+      "impressions": 23,
+      "position": 40.4
+    },
+    "restauration dents usées": {
+      "clics": 0,
+      "impressions": 53,
+      "position": 35.9
+    },
+    "rehabilitation dentaire paris": {
+      "clics": 0,
+      "impressions": 13,
+      "position": 83.8
+    },
+    "occlusodontiste": {
+      "clics": 0,
+      "impressions": 2,
+      "position": 3
+    },
+    "bruxisme paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dentiste bruxisme paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "dents usées paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "composite bonding": {
+      "clics": 13,
+      "impressions": 304,
+      "position": 7.8
+    },
+    "dentiste composite bonding": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "composite bonding paris": {
+      "clics": 11,
+      "impressions": 61,
+      "position": 4.5
+    },
+    "composite dentaire": {
+      "clics": 0,
+      "impressions": 82,
+      "position": 14.2
+    },
+    "composite dentaire paris": {
+      "clics": 0,
+      "impressions": 4,
+      "position": 8.8
+    },
+    "bonding dentaire": {
+      "clics": 1,
+      "impressions": 79,
+      "position": 14.2
+    },
+    "bonding dentaire paris": {
+      "clics": 3,
+      "impressions": 6,
+      "position": 4.7
+    },
+    "dentiste composite": {
+      "clics": 0,
+      "impressions": 18,
+      "position": 17.6
+    },
+    "composite esthétique dentaire": {
+      "clics": 1,
+      "impressions": 16,
+      "position": 2.9
+    },
+    "esthétique dentaire composite": {
+      "clics": 0,
+      "impressions": 3,
+      "position": 3.3
+    },
+    "composite bonding in paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "composite filling in paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "edge bonding in paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "edge bonding paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "facettes dentaires": {
+      "clics": 1,
+      "impressions": 4,
+      "position": 2.8
+    },
+    "facettes dentaires paris": {
+      "clics": 0,
+      "impressions": 107,
+      "position": 45.5
+    },
+    "facettes ou composite": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "facette dentaire paris 9": {
+      "clics": 0,
+      "impressions": 42,
+      "position": 17.4
+    },
+    "facettes dentaires paris 17": {
+      "clics": 0,
+      "impressions": 4,
+      "position": 61.8
+    },
+    "dentiste facette dentaire": {
+      "clics": 0,
+      "impressions": 15,
+      "position": 5.5
+    },
+    "facettes composite paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "facettes paris": {
+      "clics": 0,
+      "impressions": 7,
+      "position": 23.1
+    },
+    "dentiste esthetique paris": {
+      "clics": 0,
+      "impressions": 3,
+      "position": 11.7
+    },
+    "dentisterie esthetique paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "esthetique dentaire paris": {
+      "clics": 0,
+      "impressions": 25,
+      "position": 5.7
+    },
+    "esthetique du sourire paris": {
+      "clics": 0,
+      "impressions": 6,
+      "position": 46.3
+    },
+    "eclaircissement dentaire paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "blanchiment dentaire paris": {
+      "clics": 0,
+      "impressions": 64,
+      "position": 2
+    },
+    "taches blanches dents": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "mih dents": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "blanchiment dentaire professionnel paris 9": {
+      "clics": 0,
+      "impressions": 9,
+      "position": 3.2
+    },
+    "dentiste blanchiment dentaire": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "chirurgie dentaire esthétique": {
+      "clics": 0,
+      "impressions": 1,
+      "position": 16
+    },
+    "esthetique du sourire": {
+      "clics": 0,
+      "impressions": 37,
+      "position": 2.5
+    },
+    "dentiste esthétique du sourire": {
+      "clics": 0,
+      "impressions": 9,
+      "position": 6.6
+    },
+    "meilleur dentiste esthétique paris": {
+      "clics": 0,
+      "impressions": 15,
+      "position": 10
+    },
+    "dentiste esthétique paris": {
+      "clics": 0,
+      "impressions": 9,
+      "position": 10.7
+    },
+    "dentiste esthétique paris 9": {
+      "clics": 0,
+      "impressions": 47,
+      "position": 22.3
+    },
+    "dentiste esthetique": {
+      "clics": 0,
+      "impressions": 16,
+      "position": 3.1
+    },
+    "blanchiment dentaire": {
+      "clics": 0,
+      "impressions": 5,
+      "position": 2.2
+    },
+    "meilleur dentiste paris 9": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "taches blanches dents paris": {
+      "clics": 0,
+      "impressions": 0,
+      "position": null
+    },
+    "franck moyal": {
+      "clics": 22,
+      "impressions": 171,
+      "position": 1.3
+    },
+    "dr franck moyal": {
+      "clics": 23,
+      "impressions": 110,
+      "position": 1.6
+    },
+    "franck moyal dentiste": {
+      "clics": 12,
+      "impressions": 71,
+      "position": 3
+    },
+    "avis sur franck moyal": {
+      "clics": 0,
+      "impressions": 49,
+      "position": 7.5
+    }
+  }
+}
