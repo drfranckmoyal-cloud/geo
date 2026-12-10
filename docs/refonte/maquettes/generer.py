@@ -470,8 +470,23 @@ AJOUTS_PRO = {
 }
 
 
+# Sections du pack retirées à la demande de Franck. Le 11/12/2026, sur Médias et interviews : « dans un cadre en
+# bas il y a un oubli de texte […] qui n'a rien à faire là » — l'encadré « Pourquoi relier ces contenus depuis mon
+# site ? », qui expliquait la page au lieu de servir le lecteur.
+RETRAITS_PRO = {
+    "medias-interviews": ["Pourquoi relier ces contenus depuis mon site ?"],
+}
+
+
+def _meme_titre(x, y):
+    """Deux titres égaux aux espaces près (le pack met des espaces insécables devant « ? » et « : »)."""
+    norme = lambda s: " ".join(s.replace("\u00a0", " ").replace("\u202f", " ").split())
+    return norme(x) == norme(y)
+
+
 def ajouter(slug, sections):
-    """Pose les ajouts de AJOUTS_PRO ; un ajout qui ne trouve pas sa place arrête la fabrication."""
+    """Pose les ajouts de AJOUTS_PRO, puis ôte les sections de RETRAITS_PRO ; un ajout qui ne trouve pas sa place,
+    ou un retrait qui ne trouve pas sa section, arrête la fabrication."""
     def propre(ordre):
         # un élément de liste est (genre, texte), ou (« lien », adresse, libellé) : l'adresse ne se touche pas
         return [(g, _fr(v)) if g != "liste" else (g, [x[:-1] + (_fr(x[-1]),) for x in v]) for g, v in ordre]
@@ -494,6 +509,10 @@ def ajouter(slug, sections):
             ordre[j:j] = propre(a["ordre"])
         else:
             ordre.extend(propre(a["ordre"]))
+    for nom in RETRAITS_PRO.get(slug, []):
+        reste = [s for s in sections if not _meme_titre(s["titre"], nom)]
+        assert len(reste) == len(sections) - 1, f"{slug} : section à retirer « {nom} » introuvable"
+        sections = reste
     return sections
 
 

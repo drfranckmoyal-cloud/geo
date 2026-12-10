@@ -44,7 +44,7 @@ REVISIONS.update({u: "2026-11-10" for u in (
 REVISIONS_DENTCA = ("/tca-dents/", "/franck-moyal/", "/publications/", "/conferences-formations/")
 REVISIONS.update({u: "2026-11-17" for u in REVISIONS_DENTCA})
 # 29/11/2026 : l'entretien Dentaire365 ajouté à la page Médias et interviews
-REVISIONS["/medias-interviews/"] = "2026-11-29"
+REVISIONS["/medias-interviews/"] = "2026-12-11"  # encadré « Pourquoi relier… » retiré (Franck)
 LARGEURS = (400, 800, 1200, 1600)
 
 # ── 1. les images ─────────────────────────────────────────────────────────
