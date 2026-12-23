@@ -345,7 +345,7 @@ AJOUTS_PRO = {
     "medias-interviews": [
         # Franck, 29/11/2026 : deux interviews filmées, reprises de son Instagram (droits accordés par GC et Upcare).
         # Les ajouts « apres » la même section se posent chacun juste sous elle : le dernier écrit est le premier affiché
-        # (ordre affiché : GC, Upcare, Dentaire365, puis AO News).
+        # (ordre affiché : LinkedIn, GC, Upcare, Dentaire365, puis AO News).
         {"apres": "Entretiens, articles et interventions autour de la dentisterie esthétique, des usures et des TCA",
          "titre": "Entretien Dentaire365 — octobre 2026", "ordre": [
              ("h3", "« Usures et érosions dentaires : les clés d’une prise en charge globale »"),
@@ -389,6 +389,27 @@ AJOUTS_PRO = {
              ("liste", [("lien", "/videos/adf-2026-fibre-de-verre-everstick/", "Voir la vidéo"),
                         ("lien", "https://gc-expertise-dentaire.fr/congres_/les-rencontres-de-ladf/",
                          "Le programme GC à l’ADF")]),
+         ]},
+        # Franck, 23/12/2026 : « rajoute le lien de l'article dans drfranckmoyal ». Son article paru le jour même sur
+        # LinkedIn, présenté sans le recopier : Google garderait sinon deux versions du même texte.
+        {"apres": "Entretiens, articles et interventions autour de la dentisterie esthétique, des usures et des TCA",
+         "titre": "Article LinkedIn — décembre 2026", "ordre": [
+             ("h3", "« Orthorexie et usures dentaires : quand la quête d’une alimentation saine devient délétère pour "
+                    "les dents »"),
+             ("p", "<strong>Dr Franck Moyal, LinkedIn, 23 décembre 2026</strong>"),
+             ("p", "Des patients souvent sportifs, très attentifs à leur santé, présentent parfois des usures dentaires "
+                   "sévères. J’y fais le point sur l’orthorexie, une préoccupation obsessionnelle pour l’alimentation "
+                   "saine, et sur ce que la littérature permet d’en dire pour les dents."),
+             ("p", "L’article aborde notamment :"),
+             ("liste", [("texte", x) for x in (
+                 "le potentiel érosif d’aliments réputés sains : agrumes, eaux citronnées, vinaigre, smoothies ;",
+                 "l’association de l’érosion, de l’abrasion et de l’attrition ;",
+                 "les questions à poser au patient, sans renforcer ses restrictions alimentaires.",
+             )]),
+             ("liste", [("lien", "https://www.linkedin.com/pulse/orthorexie-et-usures-dentaires-quand-la-qu%C3%AAte-"
+                                 "dune-saine-franck-moyal-dbyse/", "Lire l’article sur LinkedIn"),
+                        ("lien", "/erosion-dentaire/", "Érosion dentaire"),
+                        ("lien", "/tca-dents/", "TCA et dents")]),
          ]},
     ],
     "publications": [
